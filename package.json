@@ -1,0 +1,20 @@
+{
+  "name": "biology_cards",
+  "version": "0.1.0",
+  "description": "Biology Cards v1 - prototype for a biology-inspired card battle.",
+  "main": "app.js",
+  "scripts": {
+    "start": "http-server -a localhost -p 4173 -c-1",
+    "simulate": "node scripts/simulate.js"
+  },
+  "keywords": [
+    "biology",
+    "card-game",
+    "prototype"
+  ],
+  "author": "CTJordan-Inc",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
